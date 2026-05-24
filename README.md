@@ -1,6 +1,7 @@
 ## Hi there 👋
 我是旁白，曾经的acmer
 现在在学习agent应用开发相关的知识
+这是我的博客链接:https://pangbai-blog.pages.dev/
 <!--
 **Pang-Bai/Pang-Bai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
