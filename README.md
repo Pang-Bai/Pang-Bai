@@ -9,6 +9,7 @@
 ## 智能旅行规划助手
 ## 2D互动小游戏
 ## 企业智能ERP系统
+项目地址：https://github.com/Pang-Bai/Company-ERP-with-agent
 <!--
 **Pang-Bai/Pang-Bai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
