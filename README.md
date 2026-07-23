@@ -7,6 +7,7 @@
 
 # 目前的项目：
 ## 智能旅行规划助手
+醒目地址：https://github.com/Pang-Bai/Travel-Plan
 ## 2D互动小游戏
 ## 企业智能ERP系统
 项目地址：https://github.com/Pang-Bai/Company-ERP-with-agent
